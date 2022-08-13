@@ -1,3 +1,0 @@
-## Study
-
-### 99bottles
