@@ -39,7 +39,7 @@
 - "Green Bar Patterns" **테스트 작성 패턴 3가지**
    - **Fake It** => writing just enough code to pass the tests
    - **Obvious Implementation** => 99부터 0가지 loop를 돌아야한다는 점, verse에게 일을 시켜야하고 모아서 결과로 만들어야 한다는 점이 명확하다. 명확하면 그것을 바로 하면 된다.
-   - **Triangulate** => 여러개의 테스트 코드를 한번에 작성한느 것(보수적인 방법)
+   - **Triangulate** => 여러개의 테스트 코드를 한번에 작성하는 것(보수적인 방법)   
 테스트로부터 코드를 만들어 내는 것. 구체적인 예들을 통해 추상화 할 수 있다.
 
 - 2.20: Verses Within a Range
