@@ -46,7 +46,7 @@
    - **Triangulate** => 여러개의 테스트 코드를 한번에 작성한느 것(보수적인 방법)
 테스트로부터 코드를 만들어 내는 것. 구체적인 예들을 통해 추상화 할 수 있다.
 
-- Listing 2.20: Verses Within a Range
+- 2.20: Verses Within a Range
 ![Screen Shot 2022-08-15 at 12 44 45 PM](https://user-images.githubusercontent.com/54441505/184573633-8382d7c9-c7c8-4a36-8165-70ad2627f2fd.png)
 
 - 2~0에 해당하는 코드 생성하기(범위)
@@ -57,10 +57,30 @@
 3) 추상화를 위한 정보를 모두 가지고 있음
 그러므로 추상화를 하는 것이 맞다.
 
-
 ### 2.7 Choosing Names
+이 챕터의 목적은 Bottles라는 클래스를 만든는 것인데, 이제 verse, verses를 했으니 song을 만들 차례이다.
+유저는 song 대신에 verses(99, 0)를 이용할 수 있다.
+song이라는 삭제하지 않을 이유가 있는가?
+
+하지만 유저는 99, 0이라는 정보를 알거나 Bottles가 어떻게 가사를 생산하는지 알 필요가 없다.
+
+* song: 이름만 알면 사용할 수 있다.
+* song대신 verses(99, 0)를 사용해야 한다면 
+   - verses 메소드 이름
+   - 두개의 인자를 요구한다는 것
+   - 인자의 의미(start, end)
+   - 전체 음악을 생성하기 위해 start, end에 넣어야하는 숫자(99, 0)
 
 ### 2.8 Revealing Intentions
+의도와 실행의 차이를 이해하면 본질을 먼저 이해하고 디테일은 나중에 (필요하다면) 이해할 수 있다.
+- 켄트 벡 -
+
+song : 의도
+verses : 실행, 반드시 필요한 public API 이지만 song의 역할을 대신 할 수는 없다.
+
+- 2.22: Shameless Green Initial
+테스트 코드에서 몇가지 빠진것이 있다.(song, 4-97절에 대한 커버리지, 순서에 대한 test)
+이 테스트를 강화시켜 봅시다.
 
 ### 2.9 Writing Cost-Effective Tests
 
