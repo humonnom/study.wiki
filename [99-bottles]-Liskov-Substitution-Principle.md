@@ -317,7 +317,7 @@ container, pronoun, quantity, action, successor라는 개념은 이전의 모든
 
 ### point
 * quantity & successor => 단일 책임 원칙
-* quantity의 일관적인 리턴 => 리스코프 치환 원친의 일반적인 적용
+* quantity의 일관적인 리턴 => 리스코프 치환 원칙의 일반적인 적용
 * flocking rules를 반복해서 추상화를 뽑아내는 것(차이를 메소드로 만들기)
 * 추상화의 일관성을 유지하는 것(quantity에서 브랜치 개수를 유지했던 것)
 
