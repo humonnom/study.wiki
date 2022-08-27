@@ -53,12 +53,10 @@ capitalize의 입력은 string이어야 하는데 어떤 경우에는 quantity�
    * 메세지 sender인 verse가 capitalize에게 메세지를 보내기 위해 몰라도 되는 것을 알아야 한다.
       * 어떤 것이든 capitalize를 사용하려면 string으로 바꿔줘야 한다는 것
 
-> subtypes must be substitutable for their supertypes
-서브타입은 수퍼타입을 대체할 수 있어야 한다.
 
 * 여기서 원칙 하나를 소개한다.
 
-### LSP 원칙
+### LSP 원칙 - SOLID 원칙 중의 하나
 
 줄임말 | 원칙 | 개념
 -- | -- | --
@@ -67,6 +65,9 @@ OCP | 개방-폐쇄 원칙 (Open/closed principle)|소프트웨어 요소는 확
 LSP | 리스코프 치환 원칙 (Liskov substitution principle)|프로그램의 객체는 프로그램의 정확성을 깨뜨리지 않으면서 하위 타입의 인스턴스로 바꿀 수 있어야 한다.
 ISP | 인터페이스 분리 원칙 (Interface segregation principle)|특정 클라이언트를 위한 인터페이스 여러 개가 범용 인터페이스 하나보다 낫다.
 DIP | 의존관계 역전 원칙 (Dependency inversion principle)|프로그래머는 추상화에 의존해야지, 구체화에 의존하면 안된다
+
+> subtypes must be substitutable for their supertypes
+서브타입은 수퍼타입을 대체할 수 있어야 한다.
 
 
 * Liskov, in plain terms, requires that objects be what they promise they are. When using inheritance, you must be able to freely substitute an instance of a subclass for an instance of its superclass. Subclasses, by definition, are all that their superclasses are, plus more, so this substitution should always work.
@@ -316,7 +317,7 @@ container, pronoun, quantity, action, successor라는 개념은 이전의 모든
 ```
 
 ### point
-* quantity & successor => 단일 책임 원칙
+* quantity & successor => 단일 책임 원칙(메소드의 책임을 섞지 않는 것)
 * quantity의 일관적인 리턴 => 리스코프 치환 원칙의 일반적인 적용
 * flocking rules를 반복해서 추상화를 뽑아내는 것(차이를 메소드로 만들기)
 * 추상화의 일관성을 유지하는 것(quantity에서 브랜치 개수를 유지했던 것)
