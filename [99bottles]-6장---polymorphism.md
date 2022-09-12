@@ -26,7 +26,7 @@ this.bottleNumberFor(bottleNumber.successor());
 |종속성 ⬇️|
 |단순함|
 
-- successor
+### successor history
 - 챕터4: 생성
    - successor가 처음 만들어졌을때는 숫자를 리턴하는 것이 리스코프 원칙에 위반되지 않았다.
    - 숫자를 리턴하는 것이 예상됨
@@ -49,11 +49,12 @@ this.bottleNumberFor(bottleNumber.successor());
 - 그리고 이름을 바꾼다(BottleNumberFor => for) 이제 메소드가 BottleNumber안에 있으므로 for만 남긴다.
    - BottleNumber.bottleNumberFor()이라고 사용하게 되는 중복(echo chamber)과 너무 긴밀한 결합을 피함
    - polymorphism을 지지한다. 
+![image](https://oswalt.dev/assets/2021/06/with-without-polymorphism.png)
        - 예시: toString
-          - Object가 toString default 메소드를 구현한다 그리고 많은 클래스들이 더 구체적은 toString을 구현한다(오버라이딩) 
-          - default, 오버라이딩 된 메서드 모두 toString이기 때문에 sender는 이 요청을 어떤 receiver에게 라도 자신있게 보낼 수 있다. 
+          - Object 클래스가 toString default 메소드를 구현한다 그리고 많은 클래스들이 더 구체적인 toString을 구현한다(오버라이딩) 
+          - default, 오버라이딩 된 메서드 모두 toString이라면 sender는 이 요청을 어떤 receiver에게 라도 자신있게 보낼 수 있다. 
           - 만약에 toString이라고 하지 않고 numberToString과 같은 식으로 over fit하게 지으면 sender는 이 이름도 알아야 하는 등 복잡성이 쓸데없이 증가한다.
-          - for도 어떤 팩토리의 이름으로도 잘 작동하는 geniric request이다. receiver의 타입에 상관없이 메세지를 보낼 수 있다. -> factory가 바뀌어도 애플리케이션을 구성하는 방법을 보존할 수 있다.
+          - for도 어떤 팩토리의 이름으로도 잘 작동하는 generic request이다. receiver의 타입에 상관없이 메세지를 보낼 수 있다. -> factory로 사용하는 클래스가 변경되어도 sender측에서는 바꿀 것이 없다.
 
 - verse메소드에서 for 메소드 사용하기(6.32)
 
@@ -127,9 +128,42 @@ toString을 쓴 방법이 통과하는 이유는 BottleNumber6가 verse가 암�
 
 
 
+---
+# polymorphism
+## What is Polymorphism
+- computer science에서는 같은 인터페이스를 통해, 다른 객체에 접근할 수 있는 것을 말한다.
+- 각 객체는 인터페이스에 대해 고유한 독립적인 구현을 제공한다.
+- oop의 core concepts 중의 하나
+
+## 종류
+- Ad hoc polymorphism (function overloading, operator overloading)
+- parametic polymorphism
+- subtyping: 상속을 통해 제공함
 
 
+<!--
+### polymorphic test
+어떤 객체가 polymorphic한지 알려면? - simple test
+- 여러개의 is-a를 통과하거나
+- 여러개의 instanceof를 통과한다면
 
+### JAVA의 경우
+JAVA의 경우, 모든 클래스는 'Object' 클래스를 확장한다. 따라서 모든 오브젝트는 두개 이상의 instanceof를 통과하므로 polymorphic하다.
+
+JAVA는 정적인 polymorphism, 동적인 polymorphism을 제공함
+1. 정적 바인딩: parameters를 다르게 해야함 -> 컴파일러가 정적 바인딩 할 수 있음
+2. 동적 바인딩: 런타임에 바인딩이 결정됨
+
+-->
+### 장점
+polymorphism의 장점: 행동을 share 할 수 있다
+
+---
+참고
+- [wiki](https://en.wikipedia.org/wiki/Polymorphism_(computer_science))
+- [OOP Concepts for Beginners: What is Polymorphism](https://stackify.com/oop-concept-polymorphism/)
+
+---
 
 
 
