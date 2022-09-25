@@ -193,9 +193,24 @@ new 타이핑을 피하는 것은 보잘 것 없는 이득이다.
 
 ## 8.8. Pushing Object Creation to the Edge
 
-하드코딩된 BottleVerse
+하드코딩된 BottleVerse 문제
 
+lyrics의 비교
+- static : 
+- 인스턴스 메소드 : 
+   - BottleNumber와 for에 의존한다.
+   - blank line을 포함한다. => 하나 이상의 역할을 함(Single Responsibility Principle.)
+   - number를 사용하는데, 이걸 참조하는 곳이 한군데 밖에 없다.
+      - 그렇다는 것은 이것이 number가 아니라 다른 것일 수 있음을 보여준다.
+      - 적합한 number를 제공할 수 있다면, 적합한 BottleNumber를 제공할 수 있을 것이다.
 
+- 이 우려들을 종합해보면 한가지 수정이 모든 것을 고칠 수 있다.
+
+Well-designed object-oriented applications consist of loosely-coupled objects that rely on polymorphism to vary behavior. 
+
+다형성은 다양한 동작들을 할 수 있는 객체를 만든다. 다른 동작을 하지만, 바깥에서 보았을때는 같아 보인다.
+
+From the...
 
 
 
