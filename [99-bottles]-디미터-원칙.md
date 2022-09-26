@@ -1,8 +1,9 @@
 ## 8.6. Obeying the Law of Demeter : 디미터 법칙에 따르기
 
-- 지난번: (8.5) BottleVerse를 템플릿으로 주입했는데 그 과정에서 이름을 BottleVerse -> verseTemplate으로 바꾸었다.
-- 종속성 체인을 포함한 코드는 Low of Demeter를 위반할 수 있다.
-- 이번 섹션에서는 그 법칙에 대해서 이야기한다.
+- 지난번: (~8.5) BottleVerse를 Bottles에서 분리하여 템플릿을 주입하는 방식으로 바꾸었다.
+
+- 이번섹션:
+   - 키워드: 종속성 체인을 포함한 코드와 Low of Demeter 위반
 
 ### 8.6.1. Understanding the Law
 - 8.19를 보면 verse 메소드가 알고 있어야 하는 것
@@ -11,19 +12,15 @@
    - 그렇게 호출한 생성자가 리턴한 객체의 lyrics 메세지를 보내야 한다는 것
    - 그 lyrics가 가사를 만들어 리턴한다는 것
 
-이것들은 Bottles가 컨트롤하지 않지만 알아야하는 것들이다.
-=> 다른말로 하면 종속성이라고 할 수 있다.
+이것들은 Bottles가 신경쓰지 않는 것들인데도 불구하고 알아야하는 것들이다.
+=> 다른말로 하면 종속성
 
-종속성은 약점이다.
+* 종속성은 약점이다.
 만약에 verseTemplate이 바뀌면, Bottles에 영향을 끼치고, Bottles가 바뀌어야만 하는 상황이 된다.
 종속성은 최소화 해야한다.
 
-이제부터 그 작업을 해보자
-
-어떤 종속성도 더해서 좋을 게 없지만, 그 중에서도 특별히 치명적인 것이 있다.
-이 코드는 디미터의 법칙을 위반한다.
-
-8.20 => bestFriend 종속성이 주입되었다고 가정한다.
+* 이제부터 그 작업을 해보자(예시 코드)
+8.20 => bestFriend 종속성은 주입되었다.
 return 문을 보면, 메세지의 체인이 이어지고 있다.
 
 여기서 Foo가 알아야하는 것은
@@ -31,15 +28,9 @@ return 문을 보면, 메세지의 체인이 이어지고 있다.
 - 이 메세지가 리턴한 객체로 preferredToy 메세지를 보낼 수 있다.
 - 이 메세지가 리턴한 객체로 .. 등
 
-맨처음에 Foo는 bestFriend 객체에게 메세지를 보내서 Pet객체를 리턴받는다.
-이 경우에 bestFriend 객체를 Foo가 알고 있으므로, direct collaborator로 볼 수 있다.
-
-여기까지는 좋은데
-그 다음에 Foo가 하는 것은 리턴받은 Pet 객체로 preferredToy 메세지를 보내는 것이다.
-Pet은 Foo의 direct collaborator가 아니다. 따라서 이 경우
-Foo가 collaborator의 collaborator에게 의존한다고 볼 수 있다.
-
-Toy에 의존하는 것은 collaborator의 collaborator의 collaborator에게 의존하는 것
+bestFriend 객체를 Foo가 알고 있으므로, direct collaborator로 볼 수 있다.
+그런데 Pet은 Foo의 direct collaborator가 아니다.(collaborator의 collaborator에게 의존)
+Toy => collaborator의 collaborator의 collaborator에게 의존
 
 지금은 작동하지만 좋은 코드가 아님을 다이어그램을 보면 알 수 있다.
 
@@ -47,17 +38,19 @@ Toy에 의존하는 것은 collaborator의 collaborator의 collaborator에게 �
 (Foo만 제공하는 것으로 요청을 수행할 수 없고, toy를 가진 Pet을 가진, Friend를 제공해야함)
 
 이 메세지들은 Foo로 하여금 다른 객체들과 밀접하게 결합되도록 한다.
-(모든 객체들이 이용가능해야 제대로 작동하기 때문에)
+(모든 객체들이 이용가능해야 제대로 작동)
 
-Foo를 재사용하려고 할때 이것은 명백해진다. 테스트는 많은 목적이 있지만, 얼마나 코드를 다시 쓰기가 쉬운지를 재현하는 역할도 한다. 밀접하게 커플링된 코드는 테스트하기 어렵다.
+테스트는 많은 목적이 있지만, 얼마나 코드를 다시 쓰기가 쉬운지를 재현하는 역할도 한다.(재사용이 얼마나 어려운지)
+밀접하게 커플링된 코드는 테스트하기 어렵다.
 왜냐면 모든 테스트를 돌리기 위해 많은 context를 제공해야하기 때문이다.
 
 이걸 차치하고서 또 나쁜 점이 있다.
-메세지를 체이닝하는 것으로 요구사항을 만족시키면, 객체가 정말로 원하는게 무엇인지 알아채지 못한상태로 코드를 일하게 한다.
+이런식으로 메세지 체이닝 코드를 짜면 객체가 정말로 원하는게 무엇인지 알아채지 못한상태로 코드를 일하게 한다.
 지금 이 예제의 경우, 메세지 체이닝이 길어지는 이유가 있는데, 그 이유가 아직 드러나지 않은 것이다.
 
-이 프로그램은 추상화에 의존하는데, 작성자는 그 뜻을 알아도 나중에 읽는 사람은 모를 수 있다.
-이것에 곧 이름을 붙여 해결해볼텐데, 그 전에 LoD의 정의에 대해 알아보자
+이 프로그램은 추상화에 의존하는데 추상화에 이름이 없다.
+작성자는 그 뜻을 알아도 나중에 읽는 사람은 모를 수 있다.
+이걸 해결하기 전에 LoD의 정의에 대해 알아보자
 
 [OOP: An Objective Sense of Style](https://www2.ccs.neu.edu/research/demeter/papers/law-of-demeter/oopsla88-law-of-demeter.pdf)에서의 정의
 
@@ -65,8 +58,9 @@ Foo를 재사용하려고 할때 이것은 명백해진다. 테스트는 많은 
 1. M의 argument classes
 2. C의 인스턴스 variable classes
 
+<!--
 M에 의해서 만들어진 객체, M이 부른 메서드나 함수에 의해 만들어진 객체, objects in global variables are considered as arguments of M
-
+-->
 
 공식적인 정의라서 함축되어있기 때문에 풀어서 보면
 
