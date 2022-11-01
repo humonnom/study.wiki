@@ -1,7 +1,7 @@
-intersection => 교집합 ∩
+intersection => 교집합 ∩   
 ![스크린샷 2022-10-31 오후 8 11 55](https://user-images.githubusercontent.com/54441505/198995067-3f488407-a301-4b00-bcc3-5b1a48eca138.png)
 
-union => 합집합 ∪
+union => 합집합 ∪   
 ![스크린샷 2022-10-31 오후 8 11 38](https://user-images.githubusercontent.com/54441505/198995029-71b8f552-328f-446b-a262-b79ae2ced49d.png)
 
 difference => 차집합 \
