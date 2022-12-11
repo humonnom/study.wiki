@@ -75,9 +75,9 @@ Given !b를 negation을 빼서 Goal로 채택한다.
 
 ### P -> Q(!Q -> !P)
 * P가 Givens로 주어졌거나 P가 옳다는 사실을 증명할 수 있다면 결론 Q에 대한 Givens로 활용할 수 있다.
-   => "modus poenes"
+   => ["modus poenes"](https://ko.wikipedia.org/wiki/%EC%A0%84%EA%B1%B4_%EA%B8%8D%EC%A0%95)
 * Q가 틀렸다는 사실을 증명할 수 있다면 P가 틀렸다고 추론할 수 있다.
-   => "modus tollens"
+   => ["modus tollens"](https://ko.wikipedia.org/wiki/%ED%9B%84%EA%B1%B4_%EB%B6%80%EC%A0%95)
 
 
 
