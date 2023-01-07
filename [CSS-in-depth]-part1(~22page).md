@@ -40,15 +40,38 @@
 각 규칙이 충돌할때 element를 어떻게 style 해야할까? => 어떤 규칙이 예상대로 동작하지 않는 경우가 있다.   
 규칙의 동작을 예상하려면 cascade에 대해 알아야 한다.
    
-      
+* stylesheet origin: 스타일이 어디서 왔는지, 스타일은 브라우저의 기본 스타일과 함께 적용됨   
+* selector specificity: 선택자의 우선 순위    
+* source order: 코드의 순서   
    
+<img width="630" alt="Screen Shot 2023-01-07 at 5 23 37 PM" src="https://user-images.githubusercontent.com/54441505/211141238-b48d56cd-647c-4cbb-a4cd-4e15e819c841.png">
+
+* 용어정리
+   * declaration: `property`: `value`의 형태로 사용   
+      * html의 attributes와 혼동하지 맙시다
+   * declaration block: curly braces 안의 declarations 그룹
+   * declaration block은 selector와 함께 사용됨 => 이것은 ruleset/ rule이라고 함
+```css
+// ruleset
+selector {
+   declaration1;   
+   declaration2;   
+   declaration3;   
+}
+```
    
+### 1.1.1 stylesheet origin
+* 우리가 만드는 css stylesheet은 author styles라고 부른다.
+* 브라우저의 디폴트 스타일은 user agent styles => 우선순위가 낮기 때문에 덮어쓸 수 있는 것
+   * 브라우저 마다 다르다.
+   * 보편적으로 비슷한 것을 한다.
+* 예외사항: `!important` annotations 가 적용된 선언
+* 따라서 순서는 이렇게 된다.
+1 Author important   
+2 Author   
+3 User agent   
    
-   
-   
-   
-   
-   
+### 1.1.2 specificity를 이해하기   
    
    
    
