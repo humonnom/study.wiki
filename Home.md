@@ -5,4 +5,5 @@
 
 ### 목록
 - 99bottles(객체지향 및 리팩토링)
-- how to prove it(수학)
+- how to prove it(논리력)
+- CSS in depth(css)
