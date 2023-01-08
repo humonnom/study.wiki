@@ -20,11 +20,11 @@
 ### default
 * 페이지의 element들의 구성을 나타낸다.
 * element의 width, height를 지정하면 `content size`를 지정하는 것이다.
-* 여기에 padding, border, margin을 더할 수 있다.
+* 여기에 padding, border 을 더할 수 있다.
 
 ### Box-sizing 속성에 `border-box`를 사용하는 경우
 * 더 예측 가능한 행동을 보여준다.
-지정하는 width, height가 content + padding + border + margin을 모두 포함한다.
+지정하는 width, height가 content + padding + border 을 모두 포함한다.
 
 <img width="295" alt="Screen Shot 2023-01-07 at 3 58 24 PM" src="https://user-images.githubusercontent.com/54441505/211135763-138a51ca-4bd4-4d88-87c5-9d664e0a2200.png">
 
