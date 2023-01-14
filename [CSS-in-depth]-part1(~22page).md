@@ -5,8 +5,8 @@
 
 ## 1. Cascade, specificity, inheritance
 
-* cascade: 종속
-* specificity: 특성
+* cascade: 종속 -> 폭포가 아래로 내려오는 모양
+* specificity: 특성 -> 구체성
 * inheritance: 상속
 
 * css가 가진 특성
