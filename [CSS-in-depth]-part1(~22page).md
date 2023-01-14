@@ -20,7 +20,7 @@
 
 ### C in CSS : Cascade
    
-
+![](https://dictionary.cambridge.org/ko/images/thumb/cascad_noun_004_0678.jpg?version=5.0.287)
 * 기본적으로 CSS는 규칙을 정하는 것이다.       
 
 어떤 조건에서 element에게 어떤 것이 벌어지기를 원한다. 그럴때 class를 사용하여 styles을 부여하고, 그것은 해당 element의 child에게도 적용된다.
@@ -113,15 +113,15 @@ selector {
 
 * specificity 때문에 적용되지 않는 스타일의 수정
    
-   * bad
+   * [bad]
    * !important mark 사용하기 => 쉽지만 나태한 fix => 지금은 문제가 안되지만 미래의 누군가가 알아내기에 어려움을 준다
    * !important를 사용하기 시작하면 연쇄적인 사용을 불러일으킨다 => 남용주의
    * 결국 다 뜯어고쳐야 하는 상황이 될 수 있음
 
-   * better
+   * [better]
    * specificity 자체를 우선적으로 적용되도록 수정 => id를 이기려면 id를 사용, 개수를 늘리는 등 적용하고자 하는 스타일의 specificity 중요도를 높인다
 
-   * best
+   * [best]
    * 원인이 되는 스타일의 specificity를 낮출 수 있다면 낮춘다 => 당위없이 id로 되어있다면 class로 낮추는 등
    * 다른 코드에 영향이 가는지 확인 필요
 
