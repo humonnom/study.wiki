@@ -2,6 +2,9 @@
 
 [what is relative units](https://developer.mozilla.org/en-US/docs/Learn/CSS/Building_blocks/Values_and_units)
 
+* em 이름 유래
+![Screen Shot 2023-01-20 at 10 32 18 PM](https://user-images.githubusercontent.com/54441505/213706671-de73c4b5-ae70-435f-a8eb-18329c92f97a.png)
+http://designwithfontforge.com/en-US/The_EM_Square.html
 
 * 각 속성에는 사용할 수 있는 value type이 있음
 * 예를 들면 <length> css data type이 있는데
@@ -73,7 +76,7 @@
 * 사용자 폰트 크기 조정
    * 사용자가 +,-로 화면의 폰트 크기를 조정하는 경우 => 일시적 적용
    * 설정에 들어가서 조정 => 이 경우 조정했음에도 불구하고 적용되지 않는 경우 ? => pixel같은 absolute value를 사용한 경우 => font size를 항상 relative units나 percentage를 사용해야하는 이유
-TODO: 더 알아보기
+
 
 * 선택에 따라 pixel, em, rem을 잘 사용해야 한다.
    * TIP: When in doubt, use rems for font size, pixels for borders, and ems for most other properties.
@@ -84,12 +87,21 @@ TODO: 더 알아보기
 
    * 문제점: 10px은 대부분의 경우 작기 때문에 거의 모든 text에 font size를 정의해야 한다.
       * 스타일 시트의 사이즈가 커짐
-   * 문제점2: 
+   * 문제점2: 1.4rem을 사용할때 14pixel이라고 생각하게 된다.(치환해서 생각하게 된다는 의미)
 
-The second problem is that when you do this, you’re still thinking in pixels. 부터 다시 읽기
+* em이나 rem으로 작업할 때는 몇 픽셀로 보이게 될지 집착하는 습관을 버려야 할 것
 
 
+## 2.3.1 기본 폰트 사이즈 설정
+* 14px을 주로 사용한다면 계산을 통해서 root에 지정한다.
+* 원하는 기본 글꼴 크기 / 브라우저 기본 사이즈인 16px => 0.875
 
+### 2.3.2 스크린 사이즈에 따라 기본 폰트 사이즈 바꾸기
+* 미디어 쿼리를 이용하면 기기 사이즈에 따라 기본 폰트 사이즈를 조정할 수 있고, 전체를 조정하는 효과가 있다.
+* 일일이 키우고 줄일 필요없이 각 미디어 쿼리의 root만 바꿔주면 된다.
+
+
+### 2.3.3 하나의 컴포넌트 수정하기(large)
 
 
 
