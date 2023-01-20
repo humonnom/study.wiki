@@ -38,7 +38,7 @@
 
 * absolute length units
    * pixels,points,picas
-   * pixel은 모니터의 실제 픽셀과 동일하지 않다.(특히 레티나에서) TODO: 더 알아보기
+   * pixel은 모니터의 실제 픽셀과 동일하지 않다.(특히 레티나에서) 
 
 ## 2.2 ems/rems
 
@@ -51,11 +51,10 @@
    * 부모 요소 font: 16px
    * 속성을 적용한 요소의 font: 16 * 1.2em => 19.2px
 
-* 대부분의 브라우저에서 16px이 default font size이다?(medium) TODO
+* 대부분의 브라우저에서 16px이 default font size이다?(medium)
 
 * font-size와 나머지 property에 같은 declared value를 사용해도, 결과는 font-size property 먼저 적용되고, 그 계산 결과가 나머지 property의 declared value로 사용되기 때문에 computed value는 서로 다르다.
 
-=> TODO: 코드예시 작성하기
 
 * 스타일이 중첩되는 경우 축소되는 현상 방지하기(Listing 2.9)
 => font-size에 ems 사용하는 것은 주의하지 않으면 예상치 못하게 동작할 우려가 있다는 것을 보여줌
