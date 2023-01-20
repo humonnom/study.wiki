@@ -7,9 +7,9 @@
 http://designwithfontforge.com/en-US/The_EM_Square.html
 
 * 각 속성에는 사용할 수 있는 value type이 있음
-* 예를 들면 <length> css data type이 있는데
-   * absolute / relative
-* <percentage>: always relative
+* 예를 들면 length css data type이 있는데
+   * absolute / relative 으로 나뉜다
+* percentage: always relative
  
 * Only pixel units are supported in React Native
 
