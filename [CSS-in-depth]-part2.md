@@ -11,7 +11,8 @@ http://designwithfontforge.com/en-US/The_EM_Square.html
    * absolute / relative 으로 나뉜다
 * percentage: always relative
  
-* Only pixel units are supported in React Native
+* React Native에서 사용하는 모든 치수는 단위가 없다.
+https://reactnative.dev/docs/height-and-width
 
 ## relative units의 미스테리
 
@@ -28,9 +29,10 @@ http://designwithfontforge.com/en-US/The_EM_Square.html
 
 ## 2.1 relative values의 힘
 
+<!--
 * css: 스타일은 웹 페이지에 late binding 된다.
 * 내용과 스타일은 둘 다 작성이 완료될 때까지 통합되지 않습니다.
-
+-->
 
 * “pixel-perfect” 디자인에서 => 반응형
    * style 계산을 페이지가 스크린에 렌더링 될때 해야할 필요
@@ -39,9 +41,11 @@ http://designwithfontforge.com/en-US/The_EM_Square.html
 
 * 그래서 relative units가 필요하다.
 
+<!--
 * absolute length units
    * pixels,points,picas
    * pixel은 모니터의 실제 픽셀과 동일하지 않다.(특히 레티나에서) 
+-->
 
 ## 2.2 ems/rems
 
@@ -54,12 +58,12 @@ http://designwithfontforge.com/en-US/The_EM_Square.html
    * 부모 요소 font: 16px
    * 속성을 적용한 요소의 font: 16 * 1.2em => 19.2px
 
-* 대부분의 브라우저에서 16px이 default font size이다?(medium)
+* 대부분의 브라우저에서 16px이 default font size이다(medium)
 
-* font-size와 나머지 property에 같은 declared value를 사용해도, 결과는 font-size property 먼저 적용되고, 그 계산 결과가 나머지 property의 declared value로 사용되기 때문에 computed value는 서로 다르다.
+* font-size와 나머지 property에 같은 declared value를 사용해도, 결과는 font-size property 먼저 적용되고, 그 계산 결과가 나머지 property의 declared value로 사용되기 때문에 computed value는 서로 다르다.(2.6)
 
 
-* 스타일이 중첩되는 경우 축소되는 현상 방지하기(Listing 2.9)
+* 스타일이 중첩되는 경우 축소되는 현상 방지하기(Listing 2.7)
 => font-size에 ems 사용하는 것은 주의하지 않으면 예상치 못하게 동작할 우려가 있다는 것을 보여줌
 
 ---
@@ -75,7 +79,7 @@ http://designwithfontforge.com/en-US/The_EM_Square.html
 
 * 사용자 폰트 크기 조정
    * 사용자가 +,-로 화면의 폰트 크기를 조정하는 경우 => 일시적 적용
-   * 설정에 들어가서 조정 => 이 경우 조정했음에도 불구하고 적용되지 않는 경우 ? => pixel같은 absolute value를 사용한 경우 => font size를 항상 relative units나 percentage를 사용해야하는 이유
+   * 설정에 들어가서 조정 => 이 경우 조정했음에도 불구하고 적용되지 않는 경우 ? => pixel같은 absolute value를 사용한 경우 => font size를 항상 relative units나 percentage를 사용해야하는 이유(font-size.html)
 
 
 * 선택에 따라 pixel, em, rem을 잘 사용해야 한다.
