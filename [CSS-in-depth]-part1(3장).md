@@ -67,6 +67,27 @@ https://developer.mozilla.org/en-US/docs/Web/CSS/border-spacing
    * 컨테이너 높이와 컨텐츠의 높이를 아는 경우 => absolute positioning (챕터 7)
    * 그 외의 경우 => (챕터 15)
 
+---
+
+# 3.3 네거티브 마진
+
+* 마진은 패딩이나 볼더와 다르게 마이너스로 적용 가능
+   * 컨테이너 밖으로 나가거나 후속 요소를 끌어와서 겹칠 수 있다.
+
+# 3.4 마진 병합 - 위, 아래로만 적용됨
+
+* 마진이 겹치면 합쳐지는 것
+* 이렇게 합쳐지는 이유는 텍스트 사이의 여백 때문이다.
+* p태그는 기본적으로 위 아래 마진을 가지고 있는데, 이것이 두 줄이 되었다고 두배가 되면 곤란하기 때문에 겹쳐지는 것이다.
+* 겹쳐지는 공식: 가장 큰 여백으로 결정 됨
+* 다른 wrapper element로 겹쳐져 있어도(인접 형제자매가 아니어도) 마진 병합은 일어난다.(collapsing multiple margins)
+
+* 마진병합 방지하기
+   * flex/ grid 레이아웃 사용
+   * border나 padding을 더하기
+   * over flow auto로 설정
+   * 컨테이너가 floated 요소거나 inline block, absolute, fixed position일때
+   * table display types(table-cell, table-row 등)
 
 
 
