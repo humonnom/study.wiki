@@ -85,7 +85,7 @@ https://developer.mozilla.org/en-US/docs/Web/CSS/border-spacing
 * 마진병합 방지하기
    * flex/ grid 레이아웃 사용
    * border나 padding을 더하기
-   * over flow auto로 설정
+   * overflow auto로 설정
    * 컨테이너가 floated 요소거나 inline block, absolute, fixed position일때
    * table display types(table-cell, table-row 등)
 
