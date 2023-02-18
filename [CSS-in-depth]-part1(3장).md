@@ -31,12 +31,12 @@ https://developer.mozilla.org/en-US/docs/Web/CSS/overflow
    * table에 border spacing property를 적용하면 됨
 https://developer.mozilla.org/en-US/docs/Web/CSS/border-spacing
 
-* => 예전에는 <table>를 레이아웃을 위해서 쓰긴 했지만 의미와 맞지 않는다(non semantic HTML)는 문제
+* => 예전에는 'table'를 레이아웃을 위해서 쓰긴 했지만 의미와 맞지 않는다(non semantic HTML)는 문제
 * => 지금은 대체 솔루션이 많다.
 
 
 
-### flex box
+### flexbox
 
 * 디스플레이를 flex로 설정하면 flex container가 되는데, 이때의 특징은 디폴트로 두 자식이 같은 높이가 된다. width, margin은 아이템마다 설정할 수 있다.
 
