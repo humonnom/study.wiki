@@ -19,7 +19,7 @@ https://developer.mozilla.org/en-US/docs/Web/CSS/overflow
 
 * 가장 많이 쓰는 방법은 같은 height를 사용하는 것이다.(create columns of equal height)
    * 문제?: 모든 열을 임의의 값으로 설정할 수 있다.
-   * 하지만 컨텐츠에 따라서 높이를 결정하도록 하면 좌절가믕ㄹ 맛본다? 뭔소리여
+   * 하지만 컨텐츠에 따라서 높이를 결정하도록 하면 좌절가믕ㄹ 맛본다
    * 어떻게 해결했나? 의사요소/ negative margin사용
    * 지금은 flex box가 있으므로 훨씬 더 쉽다
 
