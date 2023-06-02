@@ -42,7 +42,7 @@ https://www.w3schools.com/accessibility/accessibility_screen_readers.php
 https://css-tricks.com/examples/ShapesOfCSS/
 > 재미있으니 방문
 
-### z-index 설정하기
+# 4. stacking contexts와 z-index
 - document flow에서 제외 되었기 때문에 stacking도 컨트롤 해줘야함
 - 두개의 요소가 오버랩되는 문제
 - 브라우저가 페이지를 렌더링 하는 방식, stacking에 대해서
