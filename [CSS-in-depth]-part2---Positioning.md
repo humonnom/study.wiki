@@ -62,7 +62,9 @@ https://css-tricks.com/examples/ShapesOfCSS/
 - modal이 더 위에 오게 하려면 dropdown보다 나중에 그려지게 하거나(코드 위치 변경)
 - 보통 라이브러리에서 쓰는 방식 => fixed position에는 적절한 방식
 
-2. z-index
+2. z-index   
+https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_positioned_layout/Understanding_z-index/Stacking_context
+
 - code 위치 변경으로 바꾸는 것이 적절하지 않은 absolute(상위 요소에 따라 달라지므로), relative(문서 흐름에 따라 달라지므로) position에 사용
 - 숫자가 높을수록 더 앞에 표시됨
 - position이 적용된 요소에만 적용할 수 있음
