@@ -50,6 +50,7 @@ https://css-tricks.com/examples/ShapesOfCSS/
    - 브라우저는 HTML을 파싱해서 DOM으로 만든다
    - 이때 render tree라는 것을 같이 만든다.
 <img width="788" alt="Screenshot 2023-06-03 at 9 29 40 AM" src="https://github.com/humonnom/study/assets/54441505/57a940c5-5698-4567-8f0d-f8d425eaa7bc">
+   
    - https://web.dev/critical-rendering-path-render-tree-construction/
    - render tree: 엘리먼트의 시각적인 모양과 위치를 나타냄, paint 순서를 결정하는 역할
    - position을 적용하지 않으면 순서대로 그려짐(나중에 그려진것이 이전것을 덮음)
