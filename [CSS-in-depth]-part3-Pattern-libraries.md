@@ -1,5 +1,7 @@
 # 패턴 라이브러리
 
+## 10.1 패턴 라이브러리 KSS 실습
+
 * 모듈을 작성하는 것의 가장 큰 장점 : 재사용
 
 ![](https://mblogthumb-phinf.pstatic.net/20160604_74/applesmoody_1464970398501IhWDe_JPEG/attachImage_2212715429.jpeg?type=w400)
@@ -12,12 +14,52 @@
 ![](https://assets.warpspire.com/images/site/dubious-kyle.jpg)
 * Knyle Style Sheets
 
-https://github.com/kneath/kss
+https://github.com/kss-node/kss-node
 
 > KSS는 일반 텍스트로 읽기 좋으면서도 기계가 자동으로 추출하고 처리할 수 있을 만큼 구조화된 CSS 문서에 연결된 HTML 스타일가이드를 제작하는 데 도움이 되는 일련의 지침입니다. 이 도구는 CSS 전처리기(예: SCSS 또는 LESS)를 염두에 두고 설계되었으며, 다양한 CSS 프레임워크(예: YUI, Blueprint 또는 960)를 수용할 수 있을 만큼 유연합니다.
 
 
 ~~ 프로젝트 세팅 / 실습 ~~
+
+## 10.2 CSS 빌드 방식 전환
+
+> 모듈형 CSS는 CSS 확장의 핵심이며, 패턴 라이브러리는 이러한 모듈을 체계적으로 정리하는 수단입니다.
+
+### CSS First
+* html 대신 css 먼저 작성하는 것
+* 프로세스
+1. 대략적인 아이디어 구상 
+2. 패턴 라이브러리에서 페이지에 필요한 기능을 제공하는 기존 모듈을 찾아서 사용. 외부 ~ 내부 순서.
+3. 패턴 라이브러리에 존재하지 않는 모듈은 생성하고 문서화.
+4. 필요한 경우, 새로 만든 모듈 적용
+
+> 장점: CSS에 능숙한 사람이 작성할 수 있음, 재사용, 문서가 있으므로 최신 상태로 유지됨
+
+* CSS에 접근하기 위한 방법 = API
+> HTML에 CSS를 적용할 때 뿐아니라, CSS 수정시에도 지켜져야 하는 제약사항
+
+* 기존 모듈 변경 프로세스
+   - 기능이 추가됨
+1. 추가된 기능을 묘사함(설명 수정)
+2. 마크업 수정
+3. 배포
+
+* API 변경이 필요한 경우 - 버전 관리
+1. 두개의 모듈을 동시 지원
+2. 그 동안 마이그레이션 진행
+https://semver.org/ 
+
+> X.Y.Z
+
+* Patch: Z - 버그 픽스
+* Minor: Y - 기능 추가
+* Major: X - 호환 불가능(디자인을 크게 변경하는 경우 포함)
+
+* 버전을 적용하는 방법은 프로젝트 성격에 따라 다름
+
+
+=== 275page
+* Bootstrap, Foundation, and other frameworks
 
 
 
