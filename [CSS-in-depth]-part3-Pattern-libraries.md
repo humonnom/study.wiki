@@ -61,11 +61,36 @@ https://semver.org/
 === 275page
 * Bootstrap, Foundation, and other frameworks
 
+### 패턴 라이브러리
+* 모듈형 CSS의 원칙을 따름
+* 버전이 관리됨
 
+https://getbootstrap.com/
+https://get.foundation/
+https://purecss.io/
 
+* 그럼 이걸 직접 만들면 좋은점? 특화가 가능 => 작은 조직에서 적용하기에는 생성/관리 리소스가 크다
+* 프레임워크 사용 => 필요한데 없는 것도 있고, 버전 업그레이드가 어려우면 종속될 수 있다.
 
+* 조언: 무턱대고 프레임워크를 사용하는 대신 프레임워크의 사고방식을 취하세요
+* 한번 만들어보면 프레임워크를 더 잘 쓸 수 있을 것 같다.(만든 사람의 관점에서 보면)
 
+* CSS는 특이성을 증가시키는 방향으로 수정하게 된다.(기존 코드의 삭제는 어렵고 더 추가하게 됨)
+---
+# 책 밖의 내용
 
+## 디자인 시스템 vs 스타일 가이드 vs 패턴 라이브러리
+<img width="676" alt="Screenshot 2023-06-30 at 9 27 13 PM" src="https://github.com/humonnom/study/assets/54441505/92c2922d-2335-4fba-8f31-5786b2430d62">
+
+* 목표는 하나: 사용자에게 일관된 제품을 제공하기 위한 도구(규칙을 제공함)
+* 스타일 가이드
+   * 디자인과 개발 등 브랜드/상품과 관련된 모든 부분의 규칙
+   * 포함되는 항목: 색, 아이콘, 마진, 패딩, 폰트, 그리드
+
+* 패턴 라이브러리
+* 디자인 시스템
+
+https://medium.com/@whatjackhasmade/pattern-libraries-abcc45c6144c
 
 
 
