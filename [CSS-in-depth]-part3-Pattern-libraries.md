@@ -58,7 +58,7 @@ https://semver.org/
 * 버전을 적용하는 방법은 프로젝트 성격에 따라 다름
 
 
-=== 275page
+---
 * Bootstrap, Foundation, and other frameworks
 
 ### 패턴 라이브러리
@@ -76,7 +76,7 @@ https://purecss.io/
 * 한번 만들어보면 프레임워크를 더 잘 쓸 수 있을 것 같다.(만든 사람의 관점에서 보면)
 
 * CSS는 특이성을 증가시키는 방향으로 수정하게 된다.(기존 코드의 삭제는 어렵고 더 추가하게 됨)
----
+<!--
 # 책 밖의 내용
 
 ## 디자인 시스템 vs 스타일 가이드 vs 패턴 라이브러리
@@ -91,7 +91,7 @@ https://purecss.io/
 * 디자인 시스템
 
 https://medium.com/@whatjackhasmade/pattern-libraries-abcc45c6144c
-
+-->
 
 
 
