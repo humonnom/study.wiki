@@ -76,6 +76,9 @@ https://purecss.io/
 * 한번 만들어보면 프레임워크를 더 잘 쓸 수 있을 것 같다.(만든 사람의 관점에서 보면)
 
 * CSS는 특이성을 증가시키는 방향으로 수정하게 된다.(기존 코드의 삭제는 어렵고 더 추가하게 됨)
+
+https://medium.com/@whatjackhasmade/pattern-libraries-abcc45c6144c
+
 <!--
 # 책 밖의 내용
 
@@ -88,7 +91,10 @@ https://purecss.io/
    * 포함되는 항목: 색, 아이콘, 마진, 패딩, 폰트, 그리드
 
 * 패턴 라이브러리
+   * 인터페이스 중점
 * 디자인 시스템
+   * 스타일 가이드의 영향을 받아 만들어짐
+
 
 https://medium.com/@whatjackhasmade/pattern-libraries-abcc45c6144c
 -->
